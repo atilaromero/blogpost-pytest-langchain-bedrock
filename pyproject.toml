@@ -7,7 +7,10 @@ authors = [
     { name = "Atila Romero", email = "atilaromero@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "boto3>=1.41.5",
+    "langchain-aws>=1.1.0",
+]
 
 [project.scripts]
 myproj = "myproj:main"
